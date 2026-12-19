@@ -12,3 +12,25 @@ latex prosadaa/
 
 # bobot model PyTorch (kalau mau ikut, hapus baris ini)
 *.pth
+# Laravel
+.env
+.env.*
+!.env.example
+.phpunit.result.cache
+/vendor/
+/node_modules/
+/public/build/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# FastAPI
+/server ai/.venv/
+/server ai/.vscode/
+/server ai/__pycache__/
+/server ai/temp_model_folder/
