@@ -1,0 +1,14 @@
+# environment
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# dataset (download terpisah dari Kaggle)
+plantvillage dataset/
+
+# laporan dan LaTeX
+laporan/
+latex prosadaa/
+
+# bobot model PyTorch (kalau mau ikut, hapus baris ini)
+*.pth
