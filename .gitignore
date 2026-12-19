@@ -1,36 +1,25 @@
-# environment
-venv/
-__pycache__/
-.ipynb_checkpoints/
+﻿# Backup repository lokal
+.git_empty_backup/
 
-# dataset (download terpisah dari Kaggle)
-plantvillage dataset/
-
-# laporan dan LaTeX
-laporan/
-latex prosadaa/
-
-# bobot model PyTorch (kalau mau ikut, hapus baris ini)
-*.pth
 # Laravel
-.env
-.env.*
-!.env.example
-.phpunit.result.cache
-/vendor/
-/node_modules/
-/public/build/
+deteksi-penyakit-daun-tanaman/.env
+deteksi-penyakit-daun-tanaman/.env.*
+!deteksi-penyakit-daun-tanaman/.env.example
+deteksi-penyakit-daun-tanaman/vendor/
+deteksi-penyakit-daun-tanaman/node_modules/
+deteksi-penyakit-daun-tanaman/public/build/
 
 # Python
-.venv/
-venv/
-__pycache__/
-*.pyc
-*.pyo
-.pytest_cache/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/.pytest_cache/
 
 # FastAPI
-/server ai/.venv/
-/server ai/.vscode/
-/server ai/__pycache__/
-/server ai/temp_model_folder/
+server ai/.vscode/
+server ai/temp_model_folder/
+
+# Dataset gambar lokal
+/color/
